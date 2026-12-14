@@ -17,16 +17,3 @@ The OpenAI call runs server-side in a Next.js route handler (`src/app/api/gift-s
 ## Tech stack
 
 Next.js (App Router), TypeScript, Tailwind CSS, Supabase (auth and profiles), OpenAI API, deployed on Netlify.
-
-## Run locally
-
-```bash
-npm install
-npm run dev
-```
-
-Open [http://localhost:3000](http://localhost:3000). Copy `.env.example` to `.env.local` and fill in:
-
-- `NEXT_PUBLIC_OPENAI_API_TOKEN` – your OpenAI API key
-- `NEXT_PUBLIC_SUPABASE_URL` – your Supabase project URL
-- `NEXT_PUBLIC_SUPABASE_ANON_KEY` – your Supabase anon key
